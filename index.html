@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NEXUS-DC — Access</title>
+<style>
+  :root { --navy:#1a3a5c; --gold:#b8912e; --cream:#fbf9f2; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; min-height:100vh; display:flex;
+         align-items:center; justify-content:center; background:var(--cream); color:var(--navy); }
+  .card { width:min(92vw,420px); background:#fff; border:1px solid #ece3cd; border-top:4px solid var(--gold);
+          border-radius:12px; padding:38px 34px; box-shadow:0 10px 40px rgba(26,58,92,.10); text-align:center; }
+  .dia { color:var(--navy); font-size:16px; }
+  .wm { letter-spacing:.3em; font-weight:700; font-size:20px; margin:6px 0 2px; color:#2c6ea3; }
+  .k { letter-spacing:.28em; font-size:9.5px; color:#9a8f79; text-transform:uppercase; }
+  h1 { font-size:18px; margin:22px 0 6px; }
+  p { font-size:12.5px; color:#6b7280; line-height:1.6; margin-bottom:20px; }
+  input { width:100%; padding:12px 14px; font-size:15px; text-align:center; letter-spacing:.05em;
+          border:1px solid #d7ccb0; border-radius:8px; outline:none; }
+  input:focus { border-color:var(--gold); }
+  button { width:100%; margin-top:12px; padding:12px; font-size:14px; font-weight:600; color:#fff;
+           background:var(--navy); border:none; border-radius:8px; cursor:pointer; }
+  button:hover { background:#132c46; }
+  .err { color:#b3261e; font-size:12px; margin-top:12px; min-height:16px; }
+  .foot { margin-top:22px; font-size:10px; color:#a99f8a; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="dia">&#9670;</div>
+    <div class="wm">NEXUS-DC</div>
+    <div class="k">Data Center Lifecycle Risk Training</div>
+    <h1>Enter access code</h1>
+    <p>This preview is shared privately. Please enter the access code provided to you.</p>
+    <form id="f" autocomplete="off">
+      <input id="c" type="password" placeholder="Access code" aria-label="Access code" autofocus>
+      <button type="submit">Enter</button>
+    </form>
+    <div class="err" id="e"></div>
+    <div class="foot">Kennesaw State University &middot; Keyvanfar &amp; Shafaghat</div>
+  </div>
+<script>
+  // NOTE: client-side gate = "keep casual visitors out", not strong security.
+  // Change ACCESS_CODE below to whatever you share with your reviewer.
+  var ACCESS_CODE = "NEXUSDC-2026";
+  if (sessionStorage.getItem("nexusdc_ok") === "1") { location.replace("app.html"); }
+  document.getElementById("f").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    if (document.getElementById("c").value.trim() === ACCESS_CODE) {
+      sessionStorage.setItem("nexusdc_ok", "1");
+      location.replace("app.html");
+    } else {
+      document.getElementById("e").textContent = "Incorrect code. Please try again.";
+    }
+  });
+</script>
+</body>
+</html>
