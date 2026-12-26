@@ -8,32 +8,14 @@ certificate upon finishing.
 
 **Developed by** Dr. Ali Keyvanfar & Dr. Arezou Shafaghat
 **Editors:** Dr. M. Jonaidi, Dr. Simin Nasseri, Dr. Da Hu
-**Kennesaw State University**
+**A² Learning Studio**, an independent, self-funded studio
 
 ---
 
-## Program outcomes (Spring 2026 cohort)
+## Privacy
 
-| Metric | Value |
-|---|---|
-| Unique participants | **44** |
-| Total certificate submissions | 45 |
-| Kennesaw State University students | 40 |
-| External participants | 4 |
-| Modules completed per participant | 6 |
-| Program window | April 2 – 29, 2026 (28 days) |
-
-These figures are **de-identified aggregate counts** and contain no student names, emails, or other
-personally identifiable information. See `NEXUS-DC Program Completion Summary (De-identified).pdf`
-for the full breakdown and `NEXUS-DC Certificate of Completion (Specimen).pdf` for a sample of the
-certificate the platform issues.
-
-## Privacy (FERPA)
-
-This repository/site contains **no student education records**. All identifiable submission records are
-retained solely by the instructor of record at Kennesaw State University in accordance with FERPA
-(34 CFR §99). The included certificate is a **specimen** ("Sample Participant") generated for
-demonstration only.
+This repository/site contains **no student education records** and no participant data. The included certificate is a
+**specimen** ("Sample Participant") generated for demonstration only.
 
 ## Running the platform
 
